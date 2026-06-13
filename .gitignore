@@ -1,0 +1,11 @@
+data/
+dataset/
+models/
+*.h5
+*.keras
+*.pkl
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.env
+kaggle.json
