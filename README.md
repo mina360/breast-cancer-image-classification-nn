@@ -1,4 +1,3 @@
-# breast-cancer-image-classification-nn
 # Breast Cancer Image Classification using Neural Networks
 
 This project is an academic neural networks project focused on classifying breast cancer histopathology image patches into two classes: IDC Negative and IDC Positive.
